@@ -50,12 +50,15 @@ Once your GPX looks clean, upload it to **[FitData GPX to FIT Online](https://ww
 - [Online GPX to FIT Converter Guide](https://www.sasuke.top/fitdata/en/gpx-to-fit.html)
 - [Online Running FIT File Generator (400m Track Multi-Lap & GPS Noise)](https://www.sasuke.top/fitdata/en/running-fit-generator.html)
 - [Free Online FIT File Validator & Import Troubleshooting](https://www.sasuke.top/fitdata/en/fit-file-validator.html)
+- [GPX in FIT umwandeln Online (Deutsch)](https://www.sasuke.top/fitdata/de/gpx-zu-fit.html)
+- [Convertir GPX a FIT Online Gratis (Español)](https://www.sasuke.top/fitdata/es/convertir-gpx-a-fit.html)
 
 ### 中文使用教程
 - [FitData 在线 FIT 文件生成与 GPX 转 FIT 工具](https://www.sasuke.top/fitdata/)
 - [如何在线绘制跑步轨迹并导出 FIT 文件（完整教程）](https://www.sasuke.top/fitdata/fit-file-guide.html)
 - [GPX 转 FIT 在线转换教程（保留路线・自定义配速与心率）](https://www.sasuke.top/fitdata/gpx-to-fit.html)
 - [操场多圈跑步轨迹与 GPS 噪声模拟设置指南](https://www.sasuke.top/fitdata/running-track-generator.html)
+- [400米标准操场跑步道圈数对照表与多圈 FIT 轨迹生成](https://www.sasuke.top/fitdata/playground-laps-running-fit.html)
 - [FIT 文件在线校验与 Keep / 佳明 / Strava 导入失败排查](https://www.sasuke.top/fitdata/fit-file-validator.html)
 - [FIT 与 GPX 文件格式区别及主流运动平台导入说明](https://www.sasuke.top/fitdata/fit-vs-gpx.html)
 
